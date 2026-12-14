@@ -1,7 +1,7 @@
 {
-  "name": "HRD Simulator — Office Tycoon",
+  "name": "HRD Simulator — Office Chaos",
   "short_name": "HRD Simulator",
-  "description": "Game simulasi manajemen kantor HRD isometrik di PT Maju Jaya.",
+  "description": "Game simulasi komedi wawancara kerja HRD di PT Maju Jaya.",
   "start_url": "./index.html",
   "display": "fullscreen",
   "orientation": "landscape",
