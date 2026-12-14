@@ -1,4 +1,4 @@
-const CACHE_NAME = "hrd-simulator-v1";
+const CACHE_NAME = "hrd-tycoon-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
